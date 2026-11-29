@@ -1,0 +1,24 @@
+# Downloaded price data and the database can be recreated by running the
+# pipeline, so they don't need to be in the repo.
+data/raw/*.csv
+data/*.db
+
+# Logs are different on every machine / run
+logs/*.log
+logs/*.txt
+
+# Keep the empty folders so the structure shows up on GitHub
+!**/.gitkeep
+
+# outputs/ (the charts) IS committed so they show up in the README.
+
+# Python stuff
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Mac / editor files
+.DS_Store
+.vscode/
